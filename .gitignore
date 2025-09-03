@@ -1,7 +1,19 @@
 
+# Project output
 output/USC/*
+
+# IDE files
 .idea/misc.xml
 .idea/TSCP2.iml
+.vscode/
+*.swp
+*.swo
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
 code/utils/__pycache__/DataHelper.cpython-37.pyc
 code/utils/__pycache__/logger.cpython-37.pyc
 code/utils/__pycache__/training_generator.cpython-37.pyc
@@ -11,3 +23,27 @@ src/utils/__pycache__/logger.cpython-37.pyc
 src/utils/__pycache__/training_generator.cpython-37.pyc
 src/utils/__pycache__/wsdm_ds_helper.cpython-37.pyc
 src/utils/__pycache__/training_generator.cpython-37.pyc
+
+# Virtual environments
+venv/
+env/
+ENV/
+.env
+.venv
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+.tox/
+.cache
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Claude Code settings
+.claude/*
